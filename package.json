@@ -1,0 +1,18 @@
+{
+  "name": "poc",
+  "version": "1.0.0",
+  "description": "Reproduces Finding #1 from the security review of\r `immutable/ts-immutable-sdk@main`:",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "oidc-client-ts": "^3.4.1",
+    "puppeteer": "^24.43.0"
+  }
+}

@@ -1,0 +1,4 @@
+[REQ ]  POST https://auth.immutable.com/oauth/token
+        body: grant_type=authorization_code&redirect_uri=http%3A%2F%2F127.0.0.1%3A8001%2Fcallback&code=ATTACKER_AUTH_CODE_xyz789&code_verifier=19f74d9c684a4f23bc74017e4dedba3f89f6bba8ed5748c09eb966962102f10d7843157b6a9f4f53bf22b0b01da3103f&client_id=PtQRK4iRJ8GkXjiz6xfImMAYhPhW0cYk
+[RESP]  403 POST https://auth.immutable.com/oauth/token
+        body: {"error":"invalid_grant","error_description":"Invalid authorization code"}
